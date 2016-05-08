@@ -1,3 +1,7 @@
-Welcome to the TruckersMP Launcher RU wiki!
+Добро пожаловать в TruckersMP Launcher RU вики!
 
-Work In Progress.
+В разработке.
+
+
+----------------------
+Официальный сайт - http://paladin112.github.io/TruckersMP-Launcher-RU/
