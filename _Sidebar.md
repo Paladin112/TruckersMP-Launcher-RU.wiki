@@ -1,0 +1,1 @@
+[Посетить наш сайт](http://paladin112.github.io/TruckersMP-Launcher-RU/)
